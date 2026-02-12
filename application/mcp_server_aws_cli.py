@@ -1,6 +1,6 @@
 import logging
 import sys
-import mcp_basic
+from . import mcp_basic
 import subprocess
 import json
 
@@ -374,4 +374,5 @@ if __name__ =="__main__":
     print(f"###### main ######")
     mcp.run(transport="stdio")
 
-
+def main():
+    mcp.run(transport="stdio")

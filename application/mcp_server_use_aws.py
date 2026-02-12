@@ -1,7 +1,7 @@
 import json
 import logging
 import os
-import use_aws as aws_utils
+from . import use_aws as aws_utils
 import sys
 
 from mcp.server.fastmcp import FastMCP
@@ -339,4 +339,7 @@ def use_aws(
     
 if __name__ =="__main__":
     print(f"###### main ######")
-    mcp.run(transport="stdio")    
+    mcp.run(transport="stdio")
+
+def main():
+    mcp.run(transport="stdio")

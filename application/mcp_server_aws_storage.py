@@ -1,6 +1,6 @@
 import logging
 import sys
-import mcp_storage as storage
+from . import mcp_storage as storage
 
 from typing import Dict, Optional, Any
 from mcp.server.fastmcp import FastMCP 
@@ -159,4 +159,5 @@ if __name__ =="__main__":
     print(f"###### main ######")
     mcp.run(transport="stdio")
 
-
+def main():
+    mcp.run(transport="stdio")

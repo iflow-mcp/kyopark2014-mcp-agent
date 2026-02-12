@@ -1,6 +1,6 @@
 import logging
 import sys
-import mcp_log as log
+from . import mcp_log as log
 import os
 
 from typing import Dict, Optional, Any
@@ -78,4 +78,5 @@ if __name__ =="__main__":
     print(f"###### main ######")
     mcp.run(transport="stdio")
 
-
+def main():
+    mcp.run(transport="stdio")
